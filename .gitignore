@@ -73,3 +73,46 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ---- Extra Unity/IDE junk (safe to ignore) ----
+# Build artifacts
+[Bb]uild*/ 
+[Bb]uilds*/ 
+[Bb]in/ 
+[Oo]bj/
+
+# Crash dumps / profiling / recordings
+*.stackdump
+*.temp
+*.log
+*.pidb
+*.mdb
+*.svd
+*.userprefs
+*.orig
+
+# VS/Rider/IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unity cache & stuff (if not already present)
+Library/
+Temp/
+Logs/
+MemoryCaptures/
+UserSettings/*
+# Keep the XR plugin settings file if you use it
+!UserSettings/EditorUserSettings.asset
+
+# Package cache noise
+*/.DS_Store
+Packages/com.unity.package-manager*
+
